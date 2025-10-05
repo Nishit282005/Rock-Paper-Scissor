@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissor</title>
+    <link rel="stylesheet" href="rps.css">
+</head>
+<body>
+     <!--Heading-->
+    <header>
+        <h1 id="heading">Rock Paper Scissor</h1>
+    </header>
+
+    <!--Main Content-->
+    <main>
+        <button class="button" id="play">Play</button>
+        <div id="box">
+            <div class="board">  
+                <button class="symbol" id="rock"></button>
+                <button class="symbol" id="paper"></button>
+                <button class="symbol" id="scissor"></button>
+            </div>
+        </div>
+        <!--Defining the part that will show the score-->
+        <div class="score">
+            <h2 id="scoreHead">Score</h2>
+            <div class="scoreCount">
+                <h3 id="userCount">User : 0</h3>
+                <h3 id="cmpCount">Computer : 0</h3>
+            </div>
+        </div>
+        <!--Defining the part that will show the result-->
+        <div class="result">
+            <h2 id="resultHead">Result</h2>
+            <h4 id="finalRes">Your result of the round will appear here.</h3>
+        </div>
+        <button class="button" id="reset">Reset</button>
+    </main>
+    <script src="rps.js"></script>
+</body>
+</html>
